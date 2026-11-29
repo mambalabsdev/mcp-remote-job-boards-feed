@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-remote-job-boards-feed",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Remote Job Boards Feed: remote jobs from Remote OK, Himalayas, and We Work Remotely.",
   "type": "module",
   "bin": {
