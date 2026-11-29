@@ -1,0 +1,39 @@
+{
+  "name": "mcp-remote-job-boards-feed",
+  "displayName": "Remote Job Boards Feed",
+  "version": "1.0.0",
+  "description": "MCP server for Remote Job Boards Feed: remote jobs from Remote OK, Himalayas, and We Work Remotely.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-remote-job-boards-feed",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "remote-jobs",
+    "remoteok",
+    "himalayas",
+    "weworkremotely",
+    "jobs",
+    "hiring",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "remote-jobs",
+    "remoteok",
+    "himalayas",
+    "weworkremotely",
+    "jobs",
+    "hiring",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}

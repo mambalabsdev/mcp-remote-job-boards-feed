@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-remote-job-boards-feed": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-remote-job-boards-feed"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
