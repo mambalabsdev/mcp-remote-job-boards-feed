@@ -1,0 +1,51 @@
+{
+  "name": "mamba-remote-job-boards-feed",
+  "displayName": "Remote Job Boards Feed",
+  "version": "1.0.2",
+  "description": "MCP server for Remote Job Boards Feed: remote jobs from Remote OK, Himalayas, and We Work Remotely.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/remote-job-boards-feed",
+  "repository": "https://github.com/mambalabsdev/mcp-remote-job-boards-feed",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "remote-jobs",
+    "remoteok",
+    "himalayas",
+    "weworkremotely",
+    "jobs",
+    "hiring",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/remote-job-boards-feed",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-remote-job-boards-feed/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-remote-job-boards-feed": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-remote-job-boards-feed@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

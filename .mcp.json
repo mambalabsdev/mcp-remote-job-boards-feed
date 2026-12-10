@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-remote-job-boards-feed"
+        "@mambalabsdev/mcp-remote-job-boards-feed@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
