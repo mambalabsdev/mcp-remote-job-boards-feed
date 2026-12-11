@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Remote Job Boards Feed actor on Apify. Remote job boards as rows.
 
+![Remote Job Boards Feed output sample](docs/screenshots/remote-job-boards-feed.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
