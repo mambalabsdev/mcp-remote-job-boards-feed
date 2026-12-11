@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Remote Job Boards Feed actor on Apify. Remote j
 
 ## What it does
 
-Takes keywords, or none for the newest jobs, and returns one row per remote job from Remote OK, Himalayas, and We Work Remotely with title, company, location, salary when given, posted date, apply link, and source link.
+Takes keywords, or none for the newest jobs, and returns one row per remote job from Remote OK, Himalayas, and We Work Remotely with title, company, location, who can apply (country and region codes, a worldwide flag, and any time zone rule), salary when given, posted date, apply link, and source link.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search remote job boards",
     description:
-      "Search Remote OK, Himalayas, and We Work Remotely for remote jobs by keyword, or take the newest jobs. Returns one row per job with title, company, location, employment type, salary when given, categories, posted date, apply link, and source link.",
+      "Search Remote OK, Himalayas, and We Work Remotely for remote jobs by keyword, or take the newest jobs. Returns one row per job with title, company, location, location_regions, open_worldwide, timezone_requirement, employment type, salary when given, categories, posted date, apply link, and source link.",
     annotations: {
       title: "Search remote job boards",
       readOnlyHint: true,
